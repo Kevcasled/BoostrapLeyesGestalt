@@ -1,0 +1,325 @@
+﻿<!DOCTYPE html>
+<html lang="es" data-bs-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leyes de la Gestalt en Diseño Web</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- CSS Personalizado -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- JavaScript Personalizado (con defer para carga diferida) -->
+    <script src="script.js" defer></script>
+</head>
+<body data-bs-spy="scroll" data-bs-target="#navbar-gestalt" data-bs-offset="100">
+    
+    <!-- Navbar -->
+    <nav id="navbar-gestalt" class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#" style="color: var(--primary-color);">Gestalt</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#proximidad">Proximidad</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#semejanza">Semejanza</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#continuidad">Continuidad</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#cierre">Cierre</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#figura-fondo">Figura-fondo</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#simetria">Simetría</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#region">Región común</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#destino">Destino común</a></li>
+                    <li class="nav-item ms-2">
+                        <button class="theme-switcher" onclick="toggleTheme()" aria-label="Cambiar tema">
+                            <span id="theme-icon">🌙</span>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="container">
+            <h1 class="display-3 fw-bold mb-4">Leyes de la Gestalt en Diseño Web</h1>
+            <p class="lead fs-4">Cómo percibimos patrones y por qué impacta en la interfaz</p>
+        </div>
+    </header>
+
+    <!-- Sección 1: Proximidad -->
+    <section id="proximidad" class="section-gestalt">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <h2 class="display-5 mb-4 text-center">1. Proximidad</h2>
+                    <p class="lead text-center mb-5">
+                        Los elementos que están cerca unos de otros se perciben como un grupo. 
+                        Esta ley nos ayuda a organizar información en bloques visuales coherentes 
+                        sin necesidad de líneas o bordes.
+                    </p>
+                    
+                    <div class="example-box">
+                        <h3 class="h5 text-center mb-4">Ejemplo visual</h3>
+                        <div class="dots-proximity">
+                            <div class="dot-group">
+                                <div class="dot"></div>
+                                <div class="dot"></div>
+                                <div class="dot"></div>
+                            </div>
+                            <div class="dot-group">
+                                <div class="dot"></div>
+                                <div class="dot"></div>
+                                <div class="dot"></div>
+                            </div>
+                            <div class="dot-group">
+                                <div class="dot"></div>
+                                <div class="dot"></div>
+                                <div class="dot"></div>
+                            </div>
+                        </div>
+                        <p class="text-center mt-4 text-muted small">
+                            <em>Los puntos cercanos se agrupan visualmente, creando tres grupos distintos</em>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección 2: Semejanza (con Parallax) -->
+    <section id="semejanza" class="section-gestalt parallax-section" style="background-image: url('media/pawel-czerwinski-5mhH4db_79I-unsplash.jpg');">
+        <div class="container parallax-content">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <h2 class="display-5 mb-4 text-center">2. Semejanza</h2>
+                    <p class="lead text-center mb-5">
+                        Los elementos que comparten características visuales (color, forma, tamaño) 
+                        se perciben como relacionados. Es fundamental para crear jerarquías y 
+                        patrones reconocibles en interfaces.
+                    </p>
+                    
+                    <div class="example-box">
+                        <h3 class="h5 text-center mb-4">Ejemplo visual</h3>
+                        <div class="squares-similarity" role="img" aria-label="Ocho cuadrados en fila, alternando entre gris y morado, mostrando agrupación por semejanza de color">
+                            <div class="square" aria-hidden="true"></div>
+                            <div class="square highlighted" aria-hidden="true"></div>
+                            <div class="square" aria-hidden="true"></div>
+                            <div class="square highlighted" aria-hidden="true"></div>
+                            <div class="square" aria-hidden="true"></div>
+                            <div class="square highlighted" aria-hidden="true"></div>
+                            <div class="square" aria-hidden="true"></div>
+                            <div class="square highlighted" aria-hidden="true"></div>
+                        </div>
+                        <p class="text-center mt-4 text-muted small">
+                            <em>Los cuadrados del mismo color se agrupan mentalmente, incluso estando separados</em>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección 3: Continuidad -->
+    <section id="continuidad" class="section-gestalt">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <h2 class="display-5 mb-4 text-center">3. Continuidad</h2>
+                    <p class="lead text-center mb-5">
+                        El ojo sigue naturalmente líneas, curvas o secuencias de elementos. 
+                        Usamos continuidad para guiar la atención del usuario a través de la página 
+                        de forma fluida y predecible.
+                    </p>
+                    
+                    <div class="example-box">
+                        <h3 class="h5 text-center mb-4">Ejemplo visual</h3>
+                        <div class="continuity-dots">
+                            <div class="dot"></div>
+                            <div class="dot"></div>
+                            <div class="dot"></div>
+                            <div class="dot"></div>
+                            <div class="dot"></div>
+                        </div>
+                        <p class="text-center mt-4 text-muted small">
+                            <em>La secuencia de puntos crea una línea visual que el ojo sigue automáticamente</em>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección 4: Cierre (con Parallax) -->
+    <section id="cierre" class="section-gestalt parallax-section" style="background-image: url('media/photo-1760659391924-86d657118008.avif');">
+        <div class="container parallax-content">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <h2 class="display-5 mb-4 text-center">4. Cierre</h2>
+                    <p class="lead text-center mb-5">
+                        Nuestro cerebro completa formas incompletas automáticamente. 
+                        No es necesario dibujar todos los bordes para que entendamos una figura. 
+                        Esto permite diseños más limpios y minimalistas.
+                    </p>
+                    
+                    <div class="example-box">
+                        <h3 class="h5 text-center mb-4">Ejemplo visual</h3>
+                        <div class="closure-example">
+                            <div class="incomplete-circle"></div>
+                            <div class="incomplete-triangle"></div>
+                        </div>
+                        <p class="text-center mt-4 text-muted small">
+                            <em>Percibimos un círculo y un triángulo completos, aunque falten partes</em>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección 5: Figura-fondo -->
+    <section id="figura-fondo" class="section-gestalt">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <h2 class="display-5 mb-4 text-center">5. Figura-fondo</h2>
+                    <p class="lead text-center mb-5">
+                        El ojo separa objetos del fondo basándose en contraste, bordes y posición. 
+                        Es crucial para que los elementos importantes destaquen y sean el foco de atención.
+                    </p>
+                    
+                    <div class="example-box">
+                        <h3 class="h5 text-center mb-4">Ejemplo visual</h3>
+                        <div class="figure-ground" role="img" aria-label="Círculos concéntricos mostrando relación figura-fondo"></div>
+                        <p class="text-center mt-4 text-muted small">
+                            <em>El círculo interior se percibe como figura sobre el círculo exterior (fondo)</em>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección 6: Simetría (Prägnanz) -->
+    <section id="simetria" class="section-gestalt parallax-section" style="background-image: url('media/pawel-czerwinski-5mhH4db_79I-unsplash.jpg');">
+        <div class="container parallax-content">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <h2 class="display-5 mb-4 text-center">6. Simetría y Orden</h2>
+                    <p class="lead text-center mb-5">
+                        Preferimos formas simples, equilibradas y simétricas porque son más fáciles de procesar. 
+                        Los diseños simétricos transmiten estabilidad, confianza y profesionalidad.
+                    </p>
+                    
+                    <div class="example-box">
+                        <h3 class="h5 text-center mb-4">Ejemplo visual</h3>
+                        <div class="symmetry-example">
+                            <div class="symmetric-shape" role="img" aria-label="Patrón simétrico en forma de cruz">
+                                <div class="sym-box empty"></div>
+                                <div class="sym-box"></div>
+                                <div class="sym-box empty"></div>
+                                <div class="sym-box"></div>
+                                <div class="sym-box"></div>
+                                <div class="sym-box"></div>
+                                <div class="sym-box empty"></div>
+                                <div class="sym-box"></div>
+                                <div class="sym-box empty"></div>
+                            </div>
+                        </div>
+                        <p class="text-center mt-4 text-muted small">
+                            <em>La disposición simétrica es más fácil de comprender y memorizar</em>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección 7: Región común -->
+    <section id="region" class="section-gestalt">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <h2 class="display-5 mb-4 text-center">7. Región Común</h2>
+                    <p class="lead text-center mb-5">
+                        Los elementos dentro de una misma área delimitada se perciben como grupo, 
+                        incluso si son diferentes entre sí. Las tarjetas y contenedores aprovechan este principio.
+                    </p>
+                    
+                    <div class="example-box">
+                        <h3 class="h5 text-center mb-4">Ejemplo visual</h3>
+                        <div class="region-example">
+                            <div class="region-box">
+                                <div class="region-item"></div>
+                                <div class="region-item"></div>
+                                <div class="region-item"></div>
+                            </div>
+                            <div class="region-box">
+                                <div class="region-item"></div>
+                                <div class="region-item"></div>
+                            </div>
+                        </div>
+                        <p class="text-center mt-4 text-muted small">
+                            <em>Los elementos dentro de cada borde se agrupan, independientemente de su separación</em>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección 8: Destino común -->
+    <section id="destino" class="section-gestalt">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <h2 class="display-5 mb-4 text-center">8. Destino Común</h2>
+                    <p class="lead text-center mb-5">
+                        Los elementos que se mueven en la misma dirección o comparten una trayectoria 
+                        se perciben como grupo. Las animaciones coherentes refuerzan esta percepción.
+                    </p>
+                    
+                    <div class="example-box">
+                        <h3 class="h5 text-center mb-4">Ejemplo visual</h3>
+                        <div class="movement-example">
+                            <div class="arrow-group" role="img" aria-label="Tres flechas moviéndose hacia la derecha">
+                                <div class="arrow"></div>
+                                <div class="arrow"></div>
+                                <div class="arrow"></div>
+                            </div>
+                        </div>
+                        <p class="text-center mt-4 text-muted small">
+                            <em>Las flechas que se mueven juntas en la misma dirección se perciben como un conjunto</em>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container text-center">
+            <h3 class="mb-3">Proyecto Leyes de Gestalt</h3>
+            <p class="mb-2"><strong>Kevin Castellon</strong></p>
+            <p class="mb-2"><strong>2DAW - Módulo de Diseño</strong></p>
+            <p class="mb-4">Centre d'Estudis Monlau</p>
+            <p class="small mb-0">Creado con Bootstrap 5 | 2025</p>
+            <div class="mt-4">
+                <p class="small">
+                    <strong>Recursos recomendados:</strong><br>
+                    <a href="https://www.interaction-design.org/literature/topics/gestalt-principles" class="text-white" target="_blank" rel="noopener">Interaction Design Foundation</a> |
+                    <a href="https://www.smashingmagazine.com/2014/03/design-principles-visual-perception-and-the-principles-of-gestalt/" class="text-white" target="_blank" rel="noopener">Smashing Magazine</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/
+.idea/
+*.sublime-*
+*.swp
+*.swo
+
+# Dependencias (si usas npm en futuro)
+node_modules/
+package-lock.json
+
+# Build (si usas Sass o Vite después)
+dist/
+build/
+.cache/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Otros
+.env
+.env.local

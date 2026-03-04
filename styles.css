@@ -1,0 +1,404 @@
+/* ===================================
+   Variables CSS Personalizadas
+   =================================== */
+:root {
+    --primary-color: #6366f1;
+    --border-radius: 12px;
+}
+
+/* ===================================
+   Configuración General
+   =================================== */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    padding-top: 70px;
+}
+
+/* ===================================
+   Navbar
+   =================================== */
+.navbar {
+    background: rgba(255, 255, 255, 0.95) !important;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+[data-bs-theme="dark"] .navbar {
+    background: rgba(33, 37, 41, 0.95) !important;
+}
+
+.nav-link.active {
+    color: var(--primary-color) !important;
+    font-weight: 600;
+}
+
+/* ===================================
+   Hero Section
+   =================================== */
+.hero {
+    min-height: 60vh;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    text-align: center;
+}
+
+/* ===================================
+   Secciones de Gestalt
+   =================================== */
+.section-gestalt {
+    padding: 80px 0;
+    scroll-margin-top: 70px;
+}
+
+.section-gestalt:nth-child(even) {
+    background-color: rgba(0,0,0,0.02);
+}
+
+[data-bs-theme="dark"] .section-gestalt:nth-child(even) {
+    background-color: rgba(255,255,255,0.02);
+}
+
+/* ===================================
+   Efecto Parallax
+   =================================== */
+.parallax-section {
+    position: relative;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+}
+
+.parallax-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0,0,0,0.5);
+}
+
+[data-bs-theme="dark"] .parallax-section::before {
+    background: rgba(0,0,0,0.7);
+}
+
+.parallax-content {
+    position: relative;
+    z-index: 1;
+    color: white;
+}
+
+/* ===================================
+   Cajas de Ejemplos
+   =================================== */
+.example-box {
+    padding: 40px;
+    background: white;
+    border-radius: var(--border-radius);
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    margin: 30px 0;
+}
+
+[data-bs-theme="dark"] .example-box {
+    background: #1a1d20;
+}
+
+/* ===================================
+   Ejemplo 1: Proximidad
+   =================================== */
+.dots-proximity {
+    display: flex;
+    gap: 60px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.dot-group {
+    display: flex;
+    gap: 8px;
+}
+
+.dot {
+    width: 20px;
+    height: 20px;
+    background: var(--primary-color);
+    border-radius: 50%;
+}
+
+/* ===================================
+   Ejemplo 2: Semejanza
+   =================================== */
+.squares-similarity {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.square {
+    width: 50px;
+    height: 50px;
+    background: #94a3b8;
+    border-radius: 4px;
+}
+
+.square.highlighted {
+    background: var(--primary-color);
+}
+
+/* ===================================
+   Ejemplo 3: Continuidad
+   =================================== */
+.continuity-dots {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.continuity-dots .dot {
+    animation: continuityPulse 2s ease-in-out infinite;
+}
+
+.continuity-dots .dot:nth-child(2) { animation-delay: 0.3s; }
+.continuity-dots .dot:nth-child(3) { animation-delay: 0.6s; }
+.continuity-dots .dot:nth-child(4) { animation-delay: 0.9s; }
+.continuity-dots .dot:nth-child(5) { animation-delay: 1.2s; }
+
+@keyframes continuityPulse {
+    0%, 100% { 
+        transform: scale(1); 
+        opacity: 0.6; 
+    }
+    50% { 
+        transform: scale(1.3); 
+        opacity: 1; 
+    }
+}
+
+/* ===================================
+   Ejemplo 4: Cierre
+   =================================== */
+.closure-example {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.incomplete-circle {
+    width: 80px;
+    height: 80px;
+    border: 8px solid var(--primary-color);
+    border-radius: 50%;
+    border-right-color: transparent;
+}
+
+.incomplete-triangle {
+    width: 0;
+    height: 0;
+    border-left: 40px solid transparent;
+    border-right: 40px solid transparent;
+    border-bottom: 70px solid var(--primary-color);
+    position: relative;
+}
+
+.incomplete-triangle::after {
+    content: '';
+    position: absolute;
+    width: 40px;
+    height: 15px;
+    background: white;
+    bottom: 10px;
+    left: -20px;
+}
+
+[data-bs-theme="dark"] .incomplete-triangle::after {
+    background: #1a1d20;
+}
+
+/* ===================================
+   Ejemplo 5: Figura-fondo
+   =================================== */
+.figure-ground {
+    width: 200px;
+    height: 200px;
+    background: var(--primary-color);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+.figure-ground::before {
+    content: '';
+    width: 100px;
+    height: 100px;
+    background: white;
+    border-radius: 50%;
+}
+
+[data-bs-theme="dark"] .figure-ground::before {
+    background: #1a1d20;
+}
+
+/* ===================================
+   Ejemplo 6: Simetría
+   =================================== */
+.symmetry-example {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.symmetric-shape {
+    display: grid;
+    grid-template-columns: repeat(3, 30px);
+    gap: 5px;
+}
+
+.sym-box {
+    width: 30px;
+    height: 30px;
+    background: var(--primary-color);
+}
+
+.sym-box.empty {
+    background: transparent;
+}
+
+/* ===================================
+   Ejemplo 7: Región Común
+   =================================== */
+.region-example {
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.region-box {
+    padding: 30px;
+    border: 3px dashed var(--primary-color);
+    border-radius: var(--border-radius);
+    display: flex;
+    gap: 15px;
+}
+
+.region-item {
+    width: 40px;
+    height: 40px;
+    background: var(--primary-color);
+    border-radius: 8px;
+}
+
+/* ===================================
+   Ejemplo 8: Destino Común
+   =================================== */
+.movement-example {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    align-items: center;
+}
+
+.arrow-group {
+    display: flex;
+    gap: 10px;
+}
+
+.arrow {
+    width: 0;
+    height: 0;
+    border-top: 15px solid transparent;
+    border-bottom: 15px solid transparent;
+    border-left: 25px solid var(--primary-color);
+    animation: moveRight 2s ease-in-out infinite;
+}
+
+.arrow:nth-child(2) { animation-delay: 0.2s; }
+.arrow:nth-child(3) { animation-delay: 0.4s; }
+
+@keyframes moveRight {
+    0%, 100% { 
+        transform: translateX(0); 
+        opacity: 0.5; 
+    }
+    50% { 
+        transform: translateX(10px); 
+        opacity: 1; 
+    }
+}
+
+/* ===================================
+   Theme Switcher
+   =================================== */
+.theme-switcher {
+    cursor: pointer;
+    padding: 8px 12px;
+    border-radius: 6px;
+    background: rgba(99, 102, 241, 0.1);
+    border: none;
+    color: var(--bs-body-color);
+    transition: background 0.3s;
+}
+
+.theme-switcher:hover {
+    background: rgba(99, 102, 241, 0.2);
+}
+
+/* ===================================
+   Footer
+   =================================== */
+footer {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 40px 0;
+    margin-top: 80px;
+}
+
+footer a {
+    text-decoration: underline;
+    text-decoration-color: rgba(255,255,255,0.5);
+}
+
+footer a:hover {
+    text-decoration-color: white;
+}
+
+/* ===================================
+   Responsive Design
+   =================================== */
+@media (max-width: 768px) {
+    .parallax-section {
+        background-attachment: scroll;
+    }
+    
+    .hero {
+        min-height: 50vh;
+    }
+    
+    .section-gestalt {
+        padding: 50px 0;
+    }
+    
+    .navbar-brand {
+        font-size: 1.1rem;
+    }
+    
+    .dots-proximity {
+        gap: 40px;
+    }
+}
